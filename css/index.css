@@ -459,8 +459,10 @@ a {
 }
 /* End Latest Post */
 /* Start Goals */
+/* Start Goals */
 .goals {
   overflow: hidden;
+  min-height: 300px
 }
 .goals-content {
   display: flex;
@@ -469,7 +471,7 @@ a {
   gap: 50px;
   width: fit-content;
   max-width: 100%;
-  margin: 0 auto;
+  margin: 20px auto;
 }
 @media (min-width: 768px) {
   .goals-content {
@@ -550,7 +552,6 @@ a {
 @media (max-width: 767px) {
   .goals-content {
     flex-direction: column;
-    gap: 25px;
     width: 100%;
   }
   .goals .progress {
