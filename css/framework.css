@@ -184,7 +184,7 @@
 /* Start Border */
 .rad-6 {
   border-radius: 6px;
-}
+} 
 .rad-10 {
   border-radius: 10px;
 }
@@ -202,6 +202,9 @@
 .w-fit {
   width: fit-content;
 }
+.h-full {
+  height: 100%; 
+} 
 /* End Width + Height */
 /* Start Components */
 .center-flex {
