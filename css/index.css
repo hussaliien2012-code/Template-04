@@ -17,6 +17,9 @@
 *:focus {
   outline: none;
 }
+html {
+  scrol-behavior:  smooth; 
+} 
 body {
   font-family: "Open Sans", sans-serif;
   margin: 0;
@@ -40,6 +43,9 @@ ul {
 a {
   text-decoration: none;
 }
+.my-profile {
+  border-radius:  50%; 
+} 
 .page {
   min-height: 100vh;
   background-color: #f1f5f9;
